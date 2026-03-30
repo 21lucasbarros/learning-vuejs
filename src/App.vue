@@ -1,23 +1,29 @@
 <script setup lang="ts">
-import Hero from "./components/Hero.vue";
-import WhatIsVue from "./components/WhatIsVue.vue";
-import Features from "./components/Features.vue";
-import Comparison from "./components/Comparison.vue";
-import UseCases from "./components/UseCases.vue";
-import Benefits from "./components/Benefits.vue";
-import FinalCTA from "./components/FinalCTA.vue";
-import Footer from "./components/Footer.vue";
+import Header from "./components/common/Header.vue";
+import HeroSection from "./components/sections/HeroSectionNew.vue";
+import ConceptsSection from "./components/sections/ConceptsSection.vue";
+import ProjectSection from "./components/sections/ProjectSection.vue";
+import CodeShowcaseSection from "./components/sections/CodeShowcaseSection.vue";
+import ComparisonSection from "./components/sections/ComparisonSection.vue";
+import Footer from "./components/common/Footer.vue";
 </script>
 
 <template>
   <div class="min-h-screen bg-white">
-    <Hero />
-    <WhatIsVue />
-    <Features />
-    <Comparison />
-    <UseCases />
-    <Benefits />
-    <FinalCTA />
+    <Header />
+    <main>
+      <HeroSection />
+      <ConceptsSection />
+      <ProjectSection />
+      <CodeShowcaseSection />
+      <ComparisonSection />
+    </main>
     <Footer />
   </div>
 </template>
+
+<style scoped>
+main {
+  overflow-x: hidden;
+}
+</style>
